@@ -1,0 +1,25 @@
+@charset "UTF-8";
+
+/*
+    em HTML id = em CSS #
+    em HTML class = em CSS .
+*/
+
+body {
+    background-color: rgb(194, 255, 204);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: rgb(0, 136, 23);
+}
+
+h1#principal {
+    background-color: rgb(0, 136, 23);
+    color: white;
+    text-align: center;
+}
+
+h2 {
+    color: rgb(96, 136, 103);
+}
