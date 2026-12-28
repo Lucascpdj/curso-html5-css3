@@ -1,0 +1,19 @@
+@charset "UTF-8";
+
+h1#principal {
+    color: brown;
+    text-align: center;
+}
+
+.heroi {
+    color: blue;
+}
+
+.vilao {
+    color: red;
+}
+
+.descricao {
+    text-align: justify;
+}
+
