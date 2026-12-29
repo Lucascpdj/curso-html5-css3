@@ -1,0 +1,24 @@
+@charset "UTF-8";
+
+h1::after {
+    content: '📋';
+}
+
+.feita::before {
+    content: '✅';
+}
+
+.pendente::before {
+    content: '⏳';
+}
+
+#lista {
+    background-color: orange;
+    width: 300px;
+}
+
+.pendente:hover::after {
+    background-color: rgb(255, 255, 255);
+    color: red;
+    content: ' Falta fazer!';
+}
